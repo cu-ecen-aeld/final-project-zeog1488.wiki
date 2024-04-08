@@ -18,8 +18,7 @@ The aim of this project is to develop a mock security system based on RFID Tags.
 * Learn how to communicate with serial peripherals on an embedded linux system
 
 ## Block Diagram
-![](Block_Diagram.png)
-
+![](https://github.com/cu-ecen-aeld/final-project-zeog1488/blob/main/Block_Diagram.png)
 # Target Build System
 I will use Buildroot as for my target build system.
 
