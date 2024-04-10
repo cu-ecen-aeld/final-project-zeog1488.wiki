@@ -15,10 +15,10 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Z              | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/1) |
-| Sprint 1     | :heavy_plus_sign:  | Z              | [Acquire Hardware](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/2) |
-| Sprint 1     | :red_circle:  | Z              | [Establish Communication with RFID Reader](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/3) |
-| Sprint 2     | :red_circle:       | Z              | [Add Final Project Source to Buildroot Config](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/4) |
-| Sprint 2     | :red_circle:       | Z              | [Develop Socket Communication Code](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/5) |
-| Sprint 2     | :red_circle:       | Z              | [Develop RFID Reader Communication Code](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/6) |
+| Sprint 1     | :heavy_check_mark:  | Z              | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/1) |
+| Sprint 1     | :heavy_check_mark:  | Z              | [Acquire Hardware](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/2) |
+| Sprint 1     | :heavy_check_mark:  | Z              | [Establish Communication with RFID Reader](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/3) |
+| Sprint 2     | :heavy_plus_sign:       | Z              | [Add Final Project Source to Buildroot Config](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/4) |
+| Sprint 2     | :heavy_plus_sign:       | Z              | [Develop Socket Communication Code](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/5) |
+| Sprint 2     | :heavy_plus_sign:       | Z              | [Develop RFID Reader Communication Code](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/6) |
 | Sprint 3     | :red_circle:       | Z              | [Implement Tag Database](https://github.com/cu-ecen-aeld/final-project-zeog1488/issues/7) |
